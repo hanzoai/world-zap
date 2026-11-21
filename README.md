@@ -2,6 +2,8 @@
 
 # world-gw (repo: hanzoai/world-zap)
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/world-zap&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/world-zap&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/world-zap&ref=main&action=deploy)
+
 **One Go binary. MCP + ZAP native, same process.** Serves two protocols for Hanzo World real-time feeds.
 
 - **ZAP** — binary-framed WebSocket for µs-latency pub/sub at `wss://api.hanzo.ai/v1/world/zap`
